@@ -1,0 +1,5 @@
+{
+  "name": "MiniLandmark 3D",
+  "description": "Generate cute, isometric miniature 3D models of landmarks from text and reference images using Gemini 2.5.",
+  "requestFramePermissions": []
+}
